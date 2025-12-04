@@ -1,0 +1,14 @@
+    @font-face {
+        font-family:mudassir;
+        src: url(fonts/PlaywriteUSTradGuides-Regular.ttf); 
+    }
+    h1{
+        font-family:mudassir;
+        
+    }
+    *{
+        background-color: greenyellow;
+        text-align: center;
+        color:red;
+        border-color:red;
+    }
